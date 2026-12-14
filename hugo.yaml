@@ -181,7 +181,7 @@ params:
     errorpage:
       img: /Xiaoyuer-blog/img/404.avif
     comment:
-      use: none
+      use: giscus
       commentBarrage: false
       lazyload: false
       count: true
@@ -195,6 +195,15 @@ params:
         enable: false
         storage: 0.5
         limit: 5
+    giscus:
+      repo: OrdinaryRobot/Xiaoyuer-blog
+      repo_id: R_kgDOVro37Q
+      category_id: DIC_kwDOVro37c4DNVr2
+      mapping: pathname
+      theme:
+        light: preferred_color_scheme
+        dark: preferred_color_scheme
+      option: {}
     valine:
       appId: lUYWcy5GblLUZOCvcSdDiLP9-gzGzoHsz
       appKey: nKcAGPsR1ydwQjEFZcMFNGJG
