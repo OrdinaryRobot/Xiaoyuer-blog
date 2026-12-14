@@ -1,0 +1,332 @@
+baseURL: "https://ordinaryrobot.github.io/Xiaoyuer-blog/"
+title: 小鱼儿
+locale: zh-CN
+defaultContentLanguage: zh-cn
+timeZone: Asia/Shanghai
+enableRobotsTXT: true
+enableGitInfo: false
+theme: solitude
+uglyURLs:
+  posts: true
+
+outputs:
+  home: [HTML, RSS, Search, Links]
+  section: [HTML, RSS]
+  taxonomy: [HTML, RSS]
+  term: [HTML, RSS]
+
+pagination:
+  pagerSize: 10
+
+permalinks:
+  posts: /p/:slug
+
+menus:
+  main:
+    - name: 文库
+      identifier: library
+      weight: 10
+    - name: 友链
+      identifier: friends
+      weight: 20
+    - name: 项目
+      identifier: personal
+      weight: 30
+    - name: 全部文章
+      pageRef: /archives
+      parent: library
+      weight: 10
+      params:
+        icon: fas fa-folder-closed
+    - name: 全部分类
+      pageRef: /categories
+      parent: library
+      weight: 20
+      params:
+        icon: fas fa-clone
+    - name: 全部标签
+      pageRef: /tags
+      parent: library
+      weight: 30
+      params:
+        icon: fas fa-tags
+    - name: 友情链接
+      pageRef: /links
+      parent: friends
+      weight: 10
+      params:
+        icon: fas fa-link
+    - name: 宝藏博主
+      parent: friends
+      weight: 20
+      params:
+        action: travelling
+        icon: fas fa-gift
+    - name: 我的装备
+      pageRef: /equipment
+      parent: personal
+      weight: 10
+      params:
+        icon: fas fa-cogs
+    - name: 关于主题
+      pageRef: /about
+      parent: personal
+      weight: 20
+      params:
+        icon: fas fa-user
+
+params:
+  author:
+    name: 小鱼儿
+    email: ordinaryrobot@users.noreply.github.com
+  description: 小鱼儿的个人博客，记录学习、代码与生活
+  solitude:
+    site:
+      icon: /Xiaoyuer-blog/img/avatar.jpg
+      name:
+        class: text
+        custom: 小鱼儿
+    nav:
+      group:
+        项目:
+          - name: GitHub
+            url: https://github.com/OrdinaryRobot
+            icon: /Xiaoyuer-blog/img/avatar.jpg
+    hometop:
+      banner:
+        title: 小鱼儿的博客
+        desc: 记录学习、代码与生活
+      recommendList: []
+    aside:
+      home:
+        noSticky: about
+        Sticky: newest_comment,allInfo
+      post:
+        noSticky: about
+        Sticky: newestPost,newest_comment,allInfo
+      page:
+        noSticky: about
+        Sticky: newestPost,newest_comment,allInfo
+      my_card:
+        author:
+          img: /Xiaoyuer-blog/img/avatar.jpg
+          emoji: "😊"
+        description: 小鱼儿的个人博客。
+        content: 欢迎来到我的博客，记录我的学习，生活与想法。
+        witty_words: [让内容自然成为主角, 从一个配置开始, 保持克制与表达]
+        information:
+          - name: GitHub
+            url: https://github.com/OrdinaryRobot
+            icon: fab fa-github
+      siteinfo:
+           runtime: 2026-11-12 00:00:00
+
+    page:
+      default:
+        cover: [/Xiaoyuer-blog/img/default.avif]
+
+    lazyload:
+      errorimg: /Xiaoyuer-blog/img/error_load.avif
+
+    post:
+      default:
+        cover: [/Xiaoyuer-blog/img/default.avif]
+        copyright:
+          author: /Xiaoyuer-blog/img/avatar.jpg
+          author_background: /Xiaoyuer-blog/img/demo/cover-shortcodes-v2.webp
+      meta:
+        pv: true
+        comment: true
+      covercolor:
+        enable: true
+        mode: local
+      award:
+        enable: true
+        list:
+          - name: Demo
+            qrcode: /Xiaoyuer-blog/img/demo/reward-qr.svg
+      share:
+        enable: false
+        list: []
+    footer:
+      information:
+        author: /Xiaoyuer-blog/img/avatar.jpg
+        left:
+          - name: GitHub
+            url: https://github.com/OrdinaryRobot
+            icon: fab fa-github
+        right:
+          - name: 订阅
+            url: /index.xml
+            icon: fas fa-rss
+      group:
+        探索:
+          - name: 文章
+            url: /archives/
+          - name: 分类
+            url: /categories/
+          - name: 标签
+            url: /tags/
+        项目:
+          - name: GitHub
+            url: https://github.com/OrdinaryRobot
+        关于:
+          - name: 友链
+            url: /links/
+          - name: 关于主题
+            url: /about/
+      links:
+        - name: 订阅
+          url: /index.xml
+    errorpage:
+      img: /Xiaoyuer-blog/img/404.avif
+    comment:
+      use: giscus
+      commentBarrage: false
+      lazyload: false
+      count: true
+      sidebar: true
+      pv: true
+      avatar: https://weavatar.com
+      hot_tip:
+        enable: false
+        count: 3
+      newest_comment:
+        enable: false
+        storage: 0.5
+        limit: 5
+    giscus:
+      repo: OrdinaryRobot/Xiaoyuer-blog
+      repo_id: R_kgDOVro37Q
+      category_id: DIC_kwDOVro37c4DNVr2
+      mapping: pathname
+      theme:
+        light: preferred_color_scheme
+        dark: preferred_color_scheme
+      option: {}
+    valine:
+      appId: lUYWcy5GblLUZOCvcSdDiLP9-gzGzoHsz
+      appKey: nKcAGPsR1ydwQjEFZcMFNGJG
+      serverURLs: https://luywcy5g.lc-cn-n1-shared.com
+      avatar: https://weavatar.com/avatar/
+      visitor: true
+      style: true
+      option: {}
+    console:
+      recentComment:
+        enable: false
+        storage: 0.2
+    right_menu:
+      commentBarrage: false
+    recent_comments:
+      enable: false
+      limit: 50
+      cache: 0.2
+      page: /recentcomments/
+    brevity:
+      enable: true
+      page: /brevity/
+    extends:
+      head:
+        - '<link rel="stylesheet" href="/Xiaoyuer-blog/css/custom.css">'
+    envelope:
+      enable: true
+      line: 6
+      speed: 20
+      hover: true
+      loop: true
+      page: /message/
+    capsule:
+      enable: false
+      id: "8407304077"
+      server: netease
+      type: playlist
+      volume: 0.8
+    music:
+      enable: false
+      id: "8407304077"
+      server: netease
+      type: playlist
+      mutex: true
+      volume: 0.8
+      order: list
+    keyboard:
+      enable: true
+      list:
+        - modifier: shift
+          key: K
+          action: toggleKeyboard
+        - modifier: shift
+          key: A
+          action: showConsole
+        - modifier: shift
+          key: M
+          action: musicToggle
+        - modifier: shift
+          key: D
+          action: toggleTheme
+        - modifier: mod
+          key: F
+          action: openSearch
+        # AI is intentionally site-defined. Register this action with
+        # Solitude.registerShortcutAction("openAi", handler), or use url: ai/.
+        # - name: 打开AI智能对话
+        #   modifier: shift
+        #   key: C
+        #   action: openAi
+        - modifier: shift
+          key: R
+          action: randomPost
+        - name: 返回首页
+          modifier: shift
+          key: H
+          url: ./
+        - name: 友链页面
+          modifier: shift
+          key: L
+          url: links/
+    highlight:
+      enable: true
+      copy: true
+      line_numbers: true
+      max_height: 360
+      themes:
+        light: github-light
+        dark: github-dark
+    lightbox: fancybox
+    cdn:
+      shiki: https://esm.sh/shiki@4.4.3
+      fontawesome: https://fastly.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.0/css/all.min.css
+      pjax: https://fastly.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js
+      snackbar: https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js
+      lazyload: https://fastly.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js
+      fancyapps_css: https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.css
+      fancyapps_js: https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.umd.js
+      typeit: https://fastly.jsdelivr.net/npm/typeit@8.8.7/dist/index.umd.min.js
+      mermaid: https://fastly.jsdelivr.net/npm/mermaid@11.16.0/dist/mermaid.min.js
+      chart: https://fastly.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js
+      abcjs: https://fastly.jsdelivr.net/npm/abcjs@6.6.4/dist/abcjs-basic-min.js
+      katex_css: https://fastly.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css
+      katex_copytex: https://fastly.jsdelivr.net/npm/katex@0.16.47/dist/contrib/copy-tex.min.js
+      aplayer_css: https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css
+      aplayer_js: https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js
+      meting_js: https://fastly.jsdelivr.net/npm/meting@2.0.2/dist/Meting.min.js
+      colorthief: https://fastly.jsdelivr.net/npm/colorthief@3.4.0/dist/umd/color-thief.global.min.js
+      twikoo: https://fastly.jsdelivr.net/npm/twikoo@1.6.44/dist/twikoo.all.min.js
+      waline_css: https://fastly.jsdelivr.net/npm/@waline/client@3.6.0/dist/waline.css
+      waline: https://fastly.jsdelivr.net/npm/@waline/client@3.6.0/dist/waline.umd.js
+      valine: https://fastly.jsdelivr.net/npm/valine@1.5.3/dist/Valine.min.js
+      blueimp_md5: https://fastly.jsdelivr.net/npm/blueimp-md5@2.19.0/js/md5.min.js
+      artalk_css: https://fastly.jsdelivr.net/npm/artalk@2.9.1/dist/Artalk.css
+      artalk: https://fastly.jsdelivr.net/npm/artalk@2.9.1/dist/Artalk.js
+      algoliasearch: https://fastly.jsdelivr.net/npm/algoliasearch@5.46.3/dist/lite/builds/browser.umd.js
+      instantsearch_css: https://fastly.jsdelivr.net/npm/instantsearch.css@8.9.0/themes/satellite-min.css
+      instantsearch: https://fastly.jsdelivr.net/npm/instantsearch.js@4.84.0/dist/instantsearch.production.min.js
+      docsearch_css: https://fastly.jsdelivr.net/npm/@docsearch/css@4.5.0/dist/style.css
+      docsearch_js: https://fastly.jsdelivr.net/npm/@docsearch/js@4.5.0/dist/umd/index.js
+    search:
+      enable: true
+      type: local
+      local:
+        preload: true
+        CDN: /search.xml
